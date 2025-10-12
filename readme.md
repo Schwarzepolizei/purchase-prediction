@@ -69,19 +69,21 @@ CatBoost продемонстрировал наилучшее качество 
 
 ⚙️ Как запустить проект
 1. Клонирование репозитория
+```
 git clone https://github.com/Schwarzepolizei/marketing.git
 cd purchase-prediction
-
+```
 2. Установка зависимостей
 
 Рекомендуется использовать виртуальное окружение:
-
+```
 python -m venv venv
 source venv/bin/activate  # для Linux/Mac
 venv\Scripts\activate     # для Windows
-
+```
+```
 pip install -r requirements.txt
-
+```
 3. Запуск ноутбука
 
 Откройте Jupyter Notebook и запустите:
